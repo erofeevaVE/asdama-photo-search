@@ -1,0 +1,98 @@
+set,photo,article,in_base,result,matches,verdict
+calibration,000,1046283153,True,missing,,miss
+calibration,001,1046529294,True,missing,,miss
+calibration,002,1046542242,False,missing,,reject
+calibration,005,1046712228,True,missing,,miss
+calibration,008,1110166411,False,missing,,reject
+calibration,010,1110220327,True,ambiguous,1110220327 1331959032 944257499,in_options
+calibration,014,1110234884,True,ambiguous,1110234884 1135861567 1110220327,in_options
+calibration,017,1110241724,True,found,1110241724,correct
+calibration,018,1110736091,True,found,1110736091,correct
+calibration,019,1135861567,True,missing,,miss
+calibration,023,1135955712,False,missing,,reject
+calibration,026,1152238607,True,found,1152238607,correct
+calibration,027,1190588681,False,missing,,reject
+calibration,030,1190592343,False,ambiguous,1268130568 983103490 961350601,false_hit
+calibration,034,1207437275,True,found,1207437275,correct
+calibration,036,1241385025,False,missing,,reject
+calibration,040,1241395435,True,found,1241395435,correct
+calibration,043,1264118708,False,missing,,reject
+calibration,044,1264551544,True,ambiguous,1264551544 918552004 2505299074,in_options
+calibration,048,1290071228,True,found,1290071228,correct
+calibration,049,1331959032,True,ambiguous,1261895277 1331959032 1241395435,in_options
+calibration,051,1433180517,True,found,1433180517,correct
+calibration,053,370571791,False,missing,,reject
+calibration,055,490389961,False,missing,,reject
+calibration,060,494687849,False,missing,,reject
+calibration,063,495562051,False,found,866361397,false_hit
+calibration,066,529732926,True,found,529732926,correct
+calibration,068,534466450,True,missing,,miss
+calibration,070,539062235,True,found,539062235,correct
+calibration,073,553807861,True,missing,,miss
+calibration,074,554706917,True,found,554706917,correct
+calibration,078,562576061,True,ambiguous,762262328 1215802867 562576061,in_options
+calibration,081,574368253,False,missing,,reject
+calibration,083,578631140,True,found,578631140,correct
+calibration,085,583965791,False,missing,,reject
+calibration,089,585206163,False,missing,,reject
+calibration,091,601147487,False,missing,,reject
+calibration,093,630055448,True,ambiguous,630055448 825866369 825849004,in_options
+calibration,097,687612480,False,missing,,reject
+calibration,099,732957525,False,missing,,reject
+calibration,101,734351117,True,ambiguous,734351117 825849004 825866369,in_options
+calibration,106,743243826,False,missing,,reject
+calibration,108,743406052,False,missing,,reject
+calibration,113,762262328,True,found,762262328,correct
+calibration,120,775878567,False,missing,,reject
+calibration,121,783582424,False,missing,,reject
+calibration,127,803820876,False,missing,,reject
+calibration,130,803874991,True,missing,,miss
+calibration,132,825059167,False,missing,,reject
+calibration,137,837889163,False,missing,,reject
+calibration,139,866361397,True,found,866361397,correct
+calibration,145,918552004,True,found,918552004,correct
+calibration,148,961350601,True,ambiguous,961350601 983103490 1268130568,in_options
+calibration,151,978259468,False,missing,,reject
+calibration,154,978280835,True,missing,,miss
+calibration,156,983103490,True,ambiguous,983103490 961350601,in_options
+calibration,158,995683291,False,missing,,reject
+extra,003,1046542242,False,ambiguous,1046578222 1046550212 1692759693,false_hit
+extra,007,1110166411,False,missing,,reject
+extra,011,1110220327,True,missing,,miss
+extra,013,1110234884,True,missing,,miss
+extra,015,1110241724,True,missing,,miss
+extra,021,1135861567,True,ambiguous,1110234884 1135861567,in_options
+extra,022,1135955712,False,missing,,reject
+extra,029,1190588681,False,missing,,reject
+extra,032,1190592343,False,ambiguous,1268130568 983103490,false_hit
+extra,035,1207437275,True,missing,,miss
+extra,038,1241395435,True,missing,,miss
+extra,041,1264118708,False,missing,,reject
+extra,045,1264551544,True,ambiguous,1264551544 562576061 2505299074,in_options
+extra,054,370571791,False,missing,,reject
+extra,056,490389961,False,missing,,reject
+extra,061,495562051,False,missing,,reject
+extra,065,529732926,True,found,529732926,correct
+extra,069,539062235,True,found,539062235,correct
+extra,075,554706917,True,missing,,miss
+extra,079,562576061,True,missing,,miss
+extra,080,574368253,False,missing,,reject
+extra,084,578631140,True,found,578631140,correct
+extra,087,583965791,False,missing,,reject
+extra,088,585206163,False,missing,,reject
+extra,090,601147487,False,missing,,reject
+extra,094,630055448,True,found,630055448,correct
+extra,096,687612480,False,found,866361397,false_hit
+extra,100,732957525,False,missing,,reject
+extra,103,734351117,True,ambiguous,825866369 734351117 825849004,in_options
+extra,107,743406052,False,ambiguous,1046578222 1046564735 1433204948,false_hit
+extra,114,762262328,True,missing,,miss
+extra,123,783582424,False,missing,,reject
+extra,126,803820876,False,missing,,reject
+extra,129,803874991,True,found,803874991,correct
+extra,135,837889163,False,missing,,reject
+extra,140,866361397,True,found,866361397,correct
+extra,146,918552004,True,found,918552004,correct
+extra,147,961350601,True,missing,,miss
+extra,153,978280835,True,missing,,miss
+extra,157,995683291,False,missing,,reject

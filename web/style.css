@@ -1,0 +1,52 @@
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{--violet:#5737db;--sub:#66697d;--line:#e4e3ed;--pale:#f4f1ff;--ink:#1d1930}
+body{margin:0;background:#f7f7fb;color:var(--ink);font:15px/1.45 "Segoe UI",Arial,sans-serif}
+.wrap{width:min(1150px,92%);margin:auto}header{background:#fff;border-bottom:1px solid var(--line)}
+.bar,.logo,nav,.local,footer,#tools{display:flex;align-items:center}
+.bar{height:76px;gap:6%}.logo{gap:10px;font-weight:850;font-size:21px;letter-spacing:-.7px}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{border:none;background:none;padding:0}
+button:hover,a:hover{filter:brightness(.88)}:focus-visible{outline:3px solid #937dff;outline-offset:3px}
+nav{height:100%;gap:24px}nav button{font-weight:600;height:100%;color:var(--sub);border-bottom:3px solid transparent;padding-top:3px}
+nav .active{border-color:var(--violet);color:var(--violet)}#num{font-size:12px;background:#eeedf5;border-radius:6px;padding:2px 6px}
+.mode{margin-left:auto}select{font-weight:600;border:1px solid var(--line);border-radius:10px;padding:9px 13px;background:#fff}
+.headline{margin:34px 0 23px}h1,h2,h3,p{margin:0}h1{font-size:clamp(29px,3vw,40px);line-height:1.15;letter-spacing:-1.6px}
+h2{font-size:20px;letter-spacing:-.5px}h3{font-size:17px}p{color:var(--sub);margin-top:7px}
+.desk{display:grid;grid-template-columns:36% 1fr;gap:20px}
+.box{background:white;border:1px solid var(--line);border-radius:22px;padding:24px;min-width:0;box-shadow:0 4px 10px #31266303}
+.left{display:flex;flex-direction:column}.left h2{margin-bottom:16px}
+#drop{flex:auto;min-height:290px;width:100%;background:#faf9ff;border:2px dashed #c9c0f1;border-radius:15px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:9px}
+#drop.drag,#drop:hover{background:#f1eeff;filter:none;border-color:var(--violet)}
+#drop svg{color:var(--violet);margin-bottom:10px}#drop b{font-size:17px}#drop span,.local,#demo p,#hint,.small{font-size:13px;color:var(--sub)}
+#drop strong,.action{font-weight:600;background:var(--violet);color:#fff;border-radius:11px;padding:12px 24px;margin-top:12px;display:inline-block}
+.local{margin-top:16px;justify-content:center;gap:6px;font-size:12px}
+#stage{background:#f5f4fa;border-radius:12px;display:grid;place-items:center;overflow:hidden;height:265px}
+#frame{position:relative;max-width:100%;line-height:0}#photo{max-height:265px;max-width:100%;display:block}
+.cropping{cursor:crosshair;touch-action:none}#rect{position:absolute;border:2px solid white;outline:1px solid var(--violet);box-shadow:0 0 0 500px #130a3480;pointer-events:none}
+#tools{margin-top:12px;justify-content:space-between;font-size:14px}#tools button{background:var(--pale);color:var(--violet);font-weight:600;border-radius:9px;padding:9px 12px}
+#tools #change{color:var(--sub);background:#f4f4f7}
+.right,#result{display:flex;flex-direction:column}#result{flex:auto}
+.empty{margin:auto;max-width:480px;text-align:center;padding:20px 0}
+.empty h2{font-size:23px;margin-top:17px}.empty p{max-width:385px;margin:9px auto 0}
+.fan{display:flex;justify-content:center;margin:8px 0 28px}.fan img{object-fit:cover;width:93px;aspect-ratio:3/4;border:4px solid white;border-radius:13px;box-shadow:0 6px 20px #21164528;transform:rotate(-12deg)}
+.fan img:nth-child(2){transform:translateY(-13px);margin:0 -16px;z-index:1}.fan img:last-child{transform:rotate(12deg)}
+.badge{color:#147052;background:#e5f7ef;border-radius:8px;padding:5px 10px;font-size:13px;font-weight:600;align-self:start}
+.warn{color:#93510e;background:#fff2db}.miss{color:var(--sub);background:#f3f2f7}
+.single{display:grid;grid-template-columns:43% 1fr;gap:24px;align-items:center;margin:auto 0;padding:16px 0}
+.single h3{font-size:24px;line-height:1.23;margin:7px 0 12px;letter-spacing:-.65px}.single img{max-height:310px;object-fit:contain}
+.card img,.single img{width:100%;border-radius:14px;display:block}.card img{aspect-ratio:3/4;object-fit:cover;margin-bottom:12px}
+a{color:var(--violet);text-decoration:none;font-weight:600}
+.variants,#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:18px 0}
+.card{min-width:0;overflow-wrap:anywhere}.card h3{font-size:15px;line-height:1.27;margin-bottom:6px}
+.card a{display:block;font-size:14px;margin-top:7px}.time{margin-top:auto;color:var(--sub);font-size:12px}
+#demo{margin:28px 0}#examples{display:flex;gap:12px;margin-top:15px;overflow:auto;padding:3px}
+#examples button{flex:1;min-width:82px;position:relative;border-radius:14px;overflow:hidden}
+#examples img{display:block;width:100%;aspect-ratio:1.26;object-fit:cover}#examples span{background:#1b143bbb;position:absolute;bottom:6px;left:6px;border-radius:6px;padding:2px 6px;color:white;font-size:12px}
+#examples .chosen{outline:3px solid var(--violet)}
+#filter{width:min(100%,480px);padding:13px 15px;border:1px solid var(--line);border-radius:12px}
+#grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}#grid .card{background:white;padding:13px;border-radius:19px;border:1px solid var(--line)}
+#notice,#error{background:#fff1d9;padding:14px;border-radius:10px;margin-top:18px;color:#794513}
+footer.wrap{margin-top:32px;padding:22px 0;border-top:1px solid var(--line);justify-content:space-between;color:var(--sub);font-size:13px}
+@media(max-width:980px){.desk{grid-template-columns:40% 1fr}.box{padding:16px}#grid{grid-template-columns:repeat(4,1fr)}.bar{gap:3%}.single{gap:14px}.single h3{font-size:20px}.action{padding:10px}.variants{gap:9px}#tools button{padding:7px}}
+@media(max-width:760px){.bar{flex-wrap:wrap;height:auto;padding-top:12px;justify-content:space-between}nav{width:100%;order:3;height:50px}.desk{grid-template-columns:1fr}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.headline{margin:25px 0 16px}.logo{font-size:18px}#drop{min-height:220px}.single{grid-template-columns:40% 1fr}.variants .card h3,.variants .card a,.variants .small{font-size:12px}.single h3{font-size:17px}footer{flex-direction:column;gap:10px}.box{border-radius:16px}select{font-size:13px}}
+
+.desk.locked{grid-template-columns:1fr}.locked .right{min-height:320px}

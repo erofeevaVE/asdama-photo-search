@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+models/
+demo/
+*.log
+.env
+checks/
+*.part
+stock*.json
+.env.*
+
+*.bundle
+*.npz
+*.onnx
